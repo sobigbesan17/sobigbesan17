@@ -4,9 +4,9 @@
     <strong>Computer Science &amp; Mathematics Student</strong><br>
     <em>Data Analytics · Machine Learning · Data Engineering</em>
   </p>
-  <a href="https://www.linkedin.com/in/samuel-obigbesan-582b632a3/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/sobigbesan17"><img src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="mailto:sobigbesan17@gmail.com"><img src="https://img.shields.io/badge/Email-B44638?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/samuel-obigbesan-582b632a3/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/sobigbesan17"><img src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub"></a>
+  <a href="mailto:sobigbesan17@gmail.com"><img src="https://img.shields.io/badge/Email-B44638?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
 </div>
 
 ---
@@ -15,10 +15,9 @@
 
 I’m a Computer Science and Mathematics student at Loughborough University. I’m interested in using data to clarify complex problems and support better decisions. My experience includes university projects in analytics and cloud data, application development, and collaborative work.
 
-&rsaquo; **Education**: BSc Computer Science and Mathematics, Loughborough University *(in progress)*  
-&rsaquo; **Areas of interest**: Data analytics, machine learning, and cloud data engineering  
-&rsaquo; **Location**: Loughborough, United Kingdom  
-&rsaquo; **Certifications**: CompTIA Data+ *(September 2026)* · BCS Business Analysis Foundation Certificate *(July 2026)*
+&rsaquo; **Education** — BSc Computer Science and Mathematics, Loughborough University *(in progress)*  
+&rsaquo; **Areas of interest** — Data analytics, machine learning, and cloud data engineering  
+&rsaquo; **Location** — Loughborough, United Kingdom
 
 ---
 
@@ -71,7 +70,7 @@ I’m a Computer Science and Mathematics student at Loughborough University. I�
 
 ## Projects
 
-### FitZone: Gym Membership Management & Recommendation System
+### FitZone — Gym Membership Management & Recommendation System
 *Python · SQL · Scikit-learn · Tkinter*
 
 Built a desktop application for gym membership management with personalised workout suggestions based on BMI and user profiles.
@@ -107,13 +106,23 @@ Collaborated in a four-person team to build a database-backed e-commerce platfor
 
 ---
 
+## Certifications
+
+![CompTIA Data+](https://img.shields.io/badge/CompTIA-Data%2B%20Certified-C8202F?style=flat-square)
+![BCS Business Analysis](https://img.shields.io/badge/BCS-Business%20Analysis%20Foundation-176B45?style=flat-square)
+
+&rsaquo; **CompTIA Data+ (DA0-002)** — Earned September 11, 2026 · Valid through September 11, 2029  
+&rsaquo; **BCS Foundation Certificate in Business Analysis v4.1** — Pass · Awarded July 13, 2026
+
+---
+
 ## GitHub Statistics
 
 <div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=sobigbesan17&show_icons=true&hide=commits&theme=default&bg_color=ffffff&title_color=0969da&text_color=57606a&icon_color=0969da&border_color=d0d7de" alt="GitHub statistics">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sobigbesan17&layout=compact&langs_count=6&theme=default&bg_color=ffffff&title_color=0969da&text_color=57606a&border_color=d0d7de" alt="Most-used programming languages">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=sobigbesan17&amp;show_icons=true&amp;hide=commits&amp;theme=default&amp;bg_color=ffffff&amp;title_color=0969da&amp;text_color=57606a&amp;icon_color=0969da&amp;border_color=d0d7de" alt="GitHub statistics">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sobigbesan17&amp;layout=compact&amp;langs_count=6&amp;theme=default&amp;bg_color=ffffff&amp;title_color=0969da&amp;text_color=57606a&amp;border_color=d0d7de" alt="Most-used programming languages">
   <br>
-  <img width="70%" src="https://streak-stats.demolab.com/?user=sobigbesan17&background=ffffff&ring=0969da&fire=bf8700&currStreakLabel=57606a&sideLabels=57606a&dates=6e7781&currStreakNum=24292f&sideNums=24292f&stroke=d0d7de&hide_border=true" alt="GitHub contribution streak">
+  <img width="70%" src="https://streak-stats.demolab.com/?user=sobigbesan17&amp;background=ffffff&amp;ring=0969da&amp;fire=bf8700&amp;currStreakLabel=57606a&amp;sideLabels=57606a&amp;dates=6e7781&amp;currStreakNum=24292f&amp;sideNums=24292f&amp;stroke=d0d7de&amp;hide_border=true" alt="GitHub contribution streak">
 </div>
 
 ---
