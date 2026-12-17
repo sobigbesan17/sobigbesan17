@@ -111,7 +111,7 @@ Collaborated in a four-person team to build a database-backed e-commerce platfor
 ![CompTIA Data+](https://img.shields.io/badge/CompTIA-Data%2B%20Certified-C8202F?style=flat-square)
 ![BCS Business Analysis](https://img.shields.io/badge/BCS-Business%20Analysis%20Foundation-176B45?style=flat-square)
 
-&rsaquo; **CompTIA Data+ (DA0-002)** — Earned September 11, 2026 · Valid through September 11, 2029  
+&rsaquo; **CompTIA Data+ (DA0-002)** — Earned September 11, 2026
 &rsaquo; **BCS Foundation Certificate in Business Analysis v4.1** — Pass · Awarded July 13, 2026
 
 ---
