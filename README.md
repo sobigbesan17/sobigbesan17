@@ -1,64 +1,56 @@
 <div align="center">
 
-# Hi, I'm Samuel Obigbesan 👋
+# Samuel Obigbesan
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Computer+Science+%26+Mathematics+Student;Data+Analytics+%7C+Machine+Learning+%7C+Data+Engineering;Learning+to+make+data+useful" alt="Typing SVG" />
-</a>
-
-<br>
+**Computer Science & Mathematics Student**  
+**Data Analytics · Machine Learning · Data Engineering**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samuel-obigbesan-582b632a3/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sobigbesan17)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sobigbesan17@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=sobigbesan17&label=Profile%20views&color=0e75b6&style=for-the-badge)
 
 </div>
 
 ---
 
-### About me
+## About
 
-I’m studying Computer Science and Mathematics at Loughborough University. I’m interested in how data can help people understand a problem and make better decisions.
+I’m studying Computer Science and Mathematics at Loughborough University. I’m interested in using data to clarify complex problems and support better decisions.
 
-Most of my experience so far comes from university projects, where I’ve worked with Python, SQL, statistics, and cloud data tools. I’ve also built applications and worked with teams on projects outside the classroom.
+My experience includes university projects involving Python, SQL, statistics, and cloud data tools, as well as application development and collaborative project work.
 
-- 🎓 BSc Computer Science & Mathematics, Loughborough University *(in progress)*
-- 🔍 Currently exploring data analytics, machine learning, and cloud data engineering
-- 🧰 Tools I’ve been using include Azure Databricks, ADLS, Python, and SQL
-- 📍 Loughborough, UK
-- 📜 CompTIA Data+ *(Sept 2026)* · BCS Business Analysis Foundation Certificate *(July 2026)*
+- **Degree:** BSc Computer Science and Mathematics, Loughborough University *(in progress)*
+- **Areas of interest:** Data analytics, machine learning, and cloud data engineering
+- **Tools:** Azure Databricks, Azure Data Lake Storage, Python, and SQL
+- **Location:** Loughborough, United Kingdom
+- **Certifications:** CompTIA Data+ *(September 2026)* · BCS Business Analysis Foundation Certificate *(July 2026)*
 
 ---
 
-### A few things I’ve worked on
+## Selected Experience
 
-| Project or experience | What I did |
+| Project or experience | Contribution |
 | :--- | :--- |
-| **Student productivity analysis** | Used Azure Databricks and ADLS to explore a student dataset. I found a 0.82 correlation between sleep duration and final grades, then shared the findings with 150 students. |
-| **FitZone** | Added database indexes to a Python and SQL gym app, reducing query times by 21%. |
-| **Desmos Global Math Art Contest** | Reached the top 80 three years in a row (2023–2025), among more than 10,000 entries. I used Blender vertex data and Excel as part of my process. |
-| **Course representative** | Collected feedback from more than 200 students and used it to help improve guidance for our modules. |
+| **Student productivity analysis** | Used Azure Databricks and Azure Data Lake Storage to analyse student data. Identified a 0.82 correlation between sleep duration and final grades, and presented the findings to 150 students. |
+| **FitZone** | Added database indexes to a Python and SQL gym application, reducing query times by 21%. |
+| **Desmos Global Math Art Contest** | Placed in the top 80 for three consecutive years (2023–2025), among more than 10,000 entries. Used Blender vertex data and Excel in the creative process. |
+| **Course representative** | Gathered feedback from more than 200 students and contributed to improvements in module guidance. |
 
 ---
 
-### Tools I use
-
-<div align="center">
+## Technical Skills
 
 **Languages and data**
-<br>
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-<br>
+**Cloud, databases, and reporting**
 
-**Cloud, databases and reporting**
-<br>
 ![Azure Databricks](https://img.shields.io/badge/Azure%20Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
 ![Azure Data Lake](https://img.shields.io/badge/Azure%20Data%20Lake-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -66,80 +58,84 @@ Most of my experience so far comes from university projects, where I’ve worked
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
-<br>
+**Development and other tools**
 
-**Other tools**
-<br>
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![RStudio](https://img.shields.io/badge/RStudio-75AADB?style=for-the-badge&logo=rstudio&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
 
-</div>
-
 ---
 
-### Projects
+## Projects
 
 <div align="center">
 
 <a href="https://github.com/sobigbesan17/FitZone">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sobigbesan17&repo=FitZone&theme=tokyonight&hide_border=true" alt="FitZone" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sobigbesan17&repo=FitZone&theme=tokyonight&hide_border=true" alt="FitZone repository" />
 </a>
 <a href="https://github.com/sobigbesan17/SQL-Ecommerce-Project">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sobigbesan17&repo=SQL-Ecommerce-Project&theme=tokyonight&hide_border=true" alt="SQL-Ecommerce-Project" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sobigbesan17&repo=SQL-Ecommerce-Project&theme=tokyonight&hide_border=true" alt="SQL E-commerce Project repository" />
 </a>
 <a href="https://github.com/sobigbesan17/Netflix-Content-Analysis">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sobigbesan17&repo=Netflix-Content-Analysis&theme=tokyonight&hide_border=true" alt="Netflix-Content-Analysis" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sobigbesan17&repo=Netflix-Content-Analysis&theme=tokyonight&hide_border=true" alt="Netflix Content Analysis repository" />
 </a>
 
 </div>
 
-<br>
+### FitZone — Gym Membership Management and Recommendation System
+**Python · SQL · Scikit-learn · Tkinter**
 
-- **[FitZone — Gym Membership Management & Recommendation System](https://github.com/sobigbesan17/FitZone)** · *Python, SQL, Scikit-learn, Tkinter*  
-  A desktop app for managing gym memberships, with personalised workout suggestions based on BMI and user profiles. It includes password hashing, email verification, and indexed SQL queries that improved retrieval times by 21%.
+Developed a desktop application for gym membership management, with personalised workout suggestions based on BMI and user profiles. Implemented password hashing, email verification, and indexed SQL queries, reducing retrieval times by 21%.
 
-- **[SQL E-commerce Project](https://github.com/sobigbesan17/SQL-Ecommerce-Project)** · *SQL, MySQL*  
-  Used SQL to explore how a fast-growing e-commerce business could improve its operations during its first three years.
+[View repository](https://github.com/sobigbesan17/FitZone)
 
-- **[Netflix Content Analysis](https://github.com/sobigbesan17/Netflix-Content-Analysis)** · *Python, Pandas, data visualisation*  
-  Cleaned and explored Netflix’s movies and TV shows catalogue, then used visualisations to share what I found.
+### SQL E-commerce Project
+**SQL · MySQL**
 
-- **Student Productivity Analysis** · *Azure Databricks, Azure Data Lake Storage*  
-  Cleaned and prepared a student performance dataset, including handling outliers with Z-scores. I found a 0.82 correlation between sleep duration and final grades and presented the results to 150 students.
+Analysed a fast-growing e-commerce business’s first three years of operations to identify opportunities for improvement.
 
-- **Dynamic iBay E-commerce Platform** · *MySQL, PHP, HTML, CSS*  
-  Worked in a team of four to build an e-commerce platform backed by a relational database. I focused on the front end.
+[View repository](https://github.com/sobigbesan17/SQL-Ecommerce-Project)
+
+### Netflix Content Analysis
+**Python · Pandas · Data visualisation**
+
+Cleaned and explored Netflix’s film and television catalogue, then used visualisations to communicate key findings.
+
+[View repository](https://github.com/sobigbesan17/Netflix-Content-Analysis)
+
+### Student Productivity Analysis
+**Azure Databricks · Azure Data Lake Storage**
+
+Prepared and analysed student performance data, including handling outliers with Z-scores. Identified a 0.82 correlation between sleep duration and final grades and presented the results to 150 students.
+
+### Dynamic iBay E-commerce Platform
+**MySQL · PHP · HTML · CSS**
+
+Collaborated in a four-person team to build a database-backed e-commerce platform, contributing primarily to the front end.
 
 ---
 
-### GitHub activity
+## GitHub Activity
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=sobigbesan17&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=sobigbesan17&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </div>
 
----
-
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sobigbesan17&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sobigbesan17&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sobigbesan17&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sobigbesan17&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most-used programming languages" />
 </div>
 
 <div align="center">
   <br>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sobigbesan17&theme=tokyo-night&hide_border=true" alt="Samuel Obigbesan's Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sobigbesan17&theme=tokyo-night&hide_border=true" alt="GitHub contribution graph" />
 </div>
 
 ---
 
-### Get in touch
-
-<div align="center">
+## Contact
 
 [![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samuel-obigbesan-582b632a3/)
-[![Email](https://img.shields.io/badge/Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sobigbesan17@gmail.com)
-
-</div>
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sobigbesan17@gmail.com)
