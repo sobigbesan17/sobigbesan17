@@ -65,7 +65,6 @@ I’m a Computer Science and Mathematics student at Loughborough University. I�
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 
 ---
 
@@ -109,9 +108,8 @@ Collaborated in a four-person team to build a database-backed e-commerce platfor
 
 ## Certifications
 
-<div align="center">
-  <img src="assets/comptia-data-plus.png" width="100" alt="CompTIA Data+ Certified badge">
-</div>
+![CompTIA Data+](https://img.shields.io/badge/CompTIA-Data%2B%20Certified-C8202F?style=flat-square)
+![BCS Business Analysis](https://img.shields.io/badge/BCS-Business%20Analysis%20Foundation-176B45?style=flat-square)
 
 &rsaquo; **CompTIA Data+ (DA0-002)** — Earned September 11, 2026 · Valid through September 11, 2029  
 &rsaquo; **BCS Foundation Certificate in Business Analysis v4.1** — Pass · Awarded July 13, 2026
