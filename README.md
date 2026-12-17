@@ -94,17 +94,6 @@ Analysed the first three years of a fast-growing e:commerce business to identify
 Cleaned and explored Netflix’s film and television catalogue, then used visualisations to communicate key findings.
 
 [View repository](https://github.com/sobigbesan17/Netflix:Content:Analysis)
-
-### Student Productivity Analysis
-*Azure Databricks · Azure Data Lake Storage*
-
-Prepared and analysed student performance data, including handling outliers with Z:scores. Identified a 0.82 correlation between sleep duration and final grades and presented the findings to 150 students.
-
-### Dynamic iBay E:commerce Platform
-*MySQL · PHP · HTML · CSS*
-
-Collaborated in a four-person team to build a database-backed e:commerce platform, contributing primarily to the front end.
-
 ---
 
 ## Certifications
