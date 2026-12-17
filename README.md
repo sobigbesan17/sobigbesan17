@@ -60,6 +60,7 @@ Iâ€™m a Computer Science and Mathematics student at Loughborough University. Iâ€
 
 **Development & other tools**
 
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![RStudio](https://img.shields.io/badge/RStudio-75AADB?style=flat-square&logo=rstudio&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -120,7 +121,7 @@ Collaborated in a four-person team to build a database-backed e-commerce platfor
 
 <div align="center">
   <img width="48%" src="https://github-readme-stats.vercel.app/api?username=sobigbesan17&amp;show_icons=true&amp;hide=commits&amp;theme=default&amp;bg_color=ffffff&amp;title_color=0969da&amp;text_color=57606a&amp;icon_color=0969da&amp;border_color=d0d7de" alt="GitHub statistics">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sobigbesan17&amp;layout=compact&amp;langs_count=6&amp;theme=default&amp;bg_color=ffffff&amp;title_color=0969da&amp;text_color=57606a&amp;border_color=d0d7de" alt="Most-used programming languages">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sobigbesan17&amp;layout=compact&amp;langs_count=6&amp;theme=default&bg_color=ffffff&title_color=0969da&text_color=57606a&border_color=d0d7de" alt="Most-used programming languages">
   <br>
   <img width="70%" src="https://streak-stats.demolab.com/?user=sobigbesan17&amp;background=ffffff&amp;ring=0969da&amp;fire=bf8700&amp;currStreakLabel=57606a&amp;sideLabels=57606a&amp;dates=6e7781&amp;currStreakNum=24292f&amp;sideNums=24292f&amp;stroke=d0d7de&amp;hide_border=true" alt="GitHub contribution streak">
 </div>
