@@ -107,14 +107,13 @@ Collaborated in a four-person team to build a database-backed e-commerce platfor
 
 ---
 
-## GitHub
-
-The live statistics widgets have been omitted to avoid third-party API errors. For current repositories and contribution activity, visit my GitHub profile:
+## GitHub Statistics
 
 <div align="center">
-  <a href="https://github.com/sobigbesan17">
-    <img src="https://img.shields.io/badge/Explore%20my%20GitHub%20profile-0969DA?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub profile">
-  </a>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=sobigbesan17&show_icons=true&hide=commits&theme=default&bg_color=ffffff&title_color=0969da&text_color=57606a&icon_color=0969da&border_color=d0d7de" alt="GitHub statistics">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sobigbesan17&layout=compact&langs_count=6&theme=default&bg_color=ffffff&title_color=0969da&text_color=57606a&border_color=d0d7de" alt="Most-used programming languages">
+  <br>
+  <img width="70%" src="https://streak-stats.demolab.com/?user=sobigbesan17&background=ffffff&ring=0969da&fire=bf8700&currStreakLabel=57606a&sideLabels=57606a&dates=6e7781&currStreakNum=24292f&sideNums=24292f&stroke=d0d7de&hide_border=true" alt="GitHub contribution streak">
 </div>
 
 ---
