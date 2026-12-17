@@ -82,7 +82,7 @@ Built a desktop application for gym membership management with personalised work
 [View repository](https://github.com/sobigbesan17/FitZone)
 
 ### SQL E:commerce Project
-*SQL · MySQL*
+*SQL · MySQL* 
 
 Analysed the first three years of a fast-growing e:commerce business to identify operational improvement opportunities.
 
