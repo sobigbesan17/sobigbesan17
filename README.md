@@ -15,9 +15,9 @@
 
 I’m a Computer Science and Mathematics student at Loughborough University. I’m interested in using data to clarify complex problems and support better decisions. My experience includes university projects in analytics and cloud data, application development, and collaborative work.
 
-&rsaquo; **Education** — BSc Computer Science and Mathematics, Loughborough University *(in progress)*  
-&rsaquo; **Areas of interest** — Data analytics, machine learning, and cloud data engineering  
-&rsaquo; **Location** — Loughborough, United Kingdom
+&rsaquo; **Education**: BSc Computer Science and Mathematics, Loughborough University *(in progress)*  
+&rsaquo; **Areas of interest**: Data analytics, machine learning, and cloud data engineering  
+&rsaquo; **Location**: Loughborough, United Kingdom
 
 ---
 
@@ -31,7 +31,7 @@ I’m a Computer Science and Mathematics student at Loughborough University. I�
 &rsaquo; Added database indexes to a gym application, reducing query times by 21%.
 
 **Desmos Global Math Art Contest** · *Blender, Excel*  
-&rsaquo; Placed in the top 80 for three consecutive years (2023–2025), among more than 10,000 entries.
+&rsaquo; Placed in the top 80 for three consecutive years (2023:2025), among more than 10,000 entries.
 
 **Course Representative**  
 &rsaquo; Gathered feedback from more than 200 students and contributed to improvements in module guidance.
@@ -47,7 +47,7 @@ I’m a Computer Science and Mathematics student at Loughborough University. I�
 ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit::learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
 **Cloud, databases & reporting**
 
@@ -71,7 +71,7 @@ I’m a Computer Science and Mathematics student at Loughborough University. I�
 
 ## Projects
 
-### FitZone — Gym Membership Management & Recommendation System
+### FitZone: Gym Membership Management & Recommendation System
 *Python · SQL · Scikit-learn · Tkinter*
 
 Built a desktop application for gym membership management with personalised workout suggestions based on BMI and user profiles.
@@ -81,29 +81,29 @@ Built a desktop application for gym membership management with personalised work
 
 [View repository](https://github.com/sobigbesan17/FitZone)
 
-### SQL E-commerce Project
+### SQL E:commerce Project
 *SQL · MySQL*
 
-Analysed the first three years of a fast-growing e-commerce business to identify operational improvement opportunities.
+Analysed the first three years of a fast-growing e:commerce business to identify operational improvement opportunities.
 
-[View repository](https://github.com/sobigbesan17/SQL-Ecommerce-Project)
+[View repository](https://github.com/sobigbesan17/SQL:Ecommerce:Project)
 
 ### Netflix Content Analysis
 *Python · Pandas · Data visualisation*
 
 Cleaned and explored Netflix’s film and television catalogue, then used visualisations to communicate key findings.
 
-[View repository](https://github.com/sobigbesan17/Netflix-Content-Analysis)
+[View repository](https://github.com/sobigbesan17/Netflix:Content:Analysis)
 
 ### Student Productivity Analysis
 *Azure Databricks · Azure Data Lake Storage*
 
-Prepared and analysed student performance data, including handling outliers with Z-scores. Identified a 0.82 correlation between sleep duration and final grades and presented the findings to 150 students.
+Prepared and analysed student performance data, including handling outliers with Z:scores. Identified a 0.82 correlation between sleep duration and final grades and presented the findings to 150 students.
 
-### Dynamic iBay E-commerce Platform
+### Dynamic iBay E:commerce Platform
 *MySQL · PHP · HTML · CSS*
 
-Collaborated in a four-person team to build a database-backed e-commerce platform, contributing primarily to the front end.
+Collaborated in a four-person team to build a database-backed e:commerce platform, contributing primarily to the front end.
 
 ---
 
@@ -112,8 +112,8 @@ Collaborated in a four-person team to build a database-backed e-commerce platfor
 ![CompTIA Data+](https://img.shields.io/badge/CompTIA-Data%2B%20Certified-C8202F?style=flat-square)
 ![BCS Business Analysis](https://img.shields.io/badge/BCS-Business%20Analysis%20Foundation-176B45?style=flat-square)
 
-&rsaquo; **CompTIA Data+ (DA0-002)** — Earned September 11, 2026  
-&rsaquo; **BCS Foundation Certificate in Business Analysis v4.1** — Pass · Awarded July 13, 2026
+&rsaquo; **CompTIA Data+ (DA0:002)**: Earned September 11, 2026  
+&rsaquo; **BCS Foundation Certificate in Business Analysis v4.1**: Pass · Awarded July 13, 2026
 
 ---
 
@@ -121,7 +121,7 @@ Collaborated in a four-person team to build a database-backed e-commerce platfor
 
 <div align="center">
   <img width="48%" src="https://github-readme-stats.vercel.app/api?username=sobigbesan17&amp;show_icons=true&amp;hide=commits&amp;theme=default&amp;bg_color=ffffff&amp;title_color=0969da&amp;text_color=57606a&amp;icon_color=0969da&amp;border_color=d0d7de" alt="GitHub statistics">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sobigbesan17&amp;layout=compact&amp;langs_count=6&amp;theme=default&bg_color=ffffff&title_color=0969da&text_color=57606a&border_color=d0d7de" alt="Most-used programming languages">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sobigbesan17&amp;layout=compact&amp;langs_count=6&amp;theme=default&amp;bg_color=ffffff&amp;title_color=0969da&amp;text_color=57606a&amp;border_color=d0d7de" alt="Most-used programming languages">
   <br>
   <img width="70%" src="https://streak-stats.demolab.com/?user=sobigbesan17&amp;background=ffffff&amp;ring=0969da&amp;fire=bf8700&amp;currStreakLabel=57606a&amp;sideLabels=57606a&amp;dates=6e7781&amp;currStreakNum=24292f&amp;sideNums=24292f&amp;stroke=d0d7de&amp;hide_border=true" alt="GitHub contribution streak">
 </div>
