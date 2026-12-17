@@ -1,9 +1,9 @@
 <div align="center">
 
-# Hi there, I'm Samuel Obigbesan 👋
+# Hi, I'm Samuel Obigbesan 👋
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Junior+Data+Analyst+%7C+Data+Scientist+%7C+Data+Engineer;BSc+Computer+Science+%26+Mathematics+%40+Loughborough+University;Turning+Raw+Data+Into+Actionable+Insights" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Computer+Science+%26+Mathematics+Student;Data+Analytics+%7C+Machine+Learning+%7C+Data+Engineering;Learning+to+make+data+useful" alt="Typing SVG" />
 </a>
 
 <br>
@@ -17,33 +17,36 @@
 
 ---
 
-### 👨‍💼 About Me
+### About me
 
-I am a **Computer Science and Mathematics undergraduate at Loughborough University** with a strong foundation in data analytics, statistical modelling, database management, and machine learning. I enjoy analysing complex datasets, building scalable ETL workflows, optimising relational databases, and translating quantitative findings into clear, actionable insights.
+I’m studying Computer Science and Mathematics at Loughborough University. I’m interested in how data can help people understand a problem and make better decisions.
 
-- 🔭 **Currently Focused On:** Data Analytics, Machine Learning, and Cloud Data Engineering (`Azure Databricks`, `ADLS`)
-- 🎓 **Education:** BSc Computer Science & Mathematics — Loughborough University *(In Progress)*
-- 📜 **Certifications:** CompTIA Data+ *(Sept 2026)* · BCS Business Analysis Foundation Certificate *(July 2026)*
-- 📍 **Location:** Loughborough, UK
+Most of my experience so far comes from university projects, where I’ve worked with Python, SQL, statistics, and cloud data tools. I’ve also built applications and worked with teams on projects outside the classroom.
+
+- 🎓 BSc Computer Science & Mathematics, Loughborough University *(in progress)*
+- 🔍 Currently exploring data analytics, machine learning, and cloud data engineering
+- 🧰 Tools I’ve been using include Azure Databricks, ADLS, Python, and SQL
+- 📍 Loughborough, UK
+- 📜 CompTIA Data+ *(Sept 2026)* · BCS Business Analysis Foundation Certificate *(July 2026)*
 
 ---
 
-### 🏆 Key Impact & Achievements
+### A few things I’ve worked on
 
-| Metric / Milestone | Highlight |
+| Project or experience | What I did |
 | :--- | :--- |
-| **0.82 Correlation** | Identified a strong correlation between sleep duration and final grades in a large student dataset using **Azure Databricks & ADLS**, presenting insights to **150 students**. |
-| **21% Faster Queries** | Optimised SQL query performance via database indexing in a Python + SQL gym membership and recommendation application. |
-| **Top 80 Globally (3×)** | **Desmos Global Math Art Contest** — Three-time consecutive finalist (2023–2025) out of **10,000+ global entries**, transforming Blender vertex data into Excel via ETL-style workflows. |
-| **200+ Students Surveyed** | As Part A CS & Mathematics Course Representative, collected and analysed structured feedback using Microsoft Forms to drive module guidance improvements. |
+| **Student productivity analysis** | Used Azure Databricks and ADLS to explore a student dataset. I found a 0.82 correlation between sleep duration and final grades, then shared the findings with 150 students. |
+| **FitZone** | Added database indexes to a Python and SQL gym app, reducing query times by 21%. |
+| **Desmos Global Math Art Contest** | Reached the top 80 three years in a row (2023–2025), among more than 10,000 entries. I used Blender vertex data and Excel as part of my process. |
+| **Course representative** | Collected feedback from more than 200 students and used it to help improve guidance for our modules. |
 
 ---
 
-### 💻 Tech Stack & Tools
+### Tools I use
 
 <div align="center">
 
-**Languages & Data Manipulation**
+**Languages and data**
 <br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -54,7 +57,7 @@ I am a **Computer Science and Mathematics undergraduate at Loughborough Universi
 
 <br>
 
-**Cloud, Databases & BI**
+**Cloud, databases and reporting**
 <br>
 ![Azure Databricks](https://img.shields.io/badge/Azure%20Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
 ![Azure Data Lake](https://img.shields.io/badge/Azure%20Data%20Lake-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
@@ -65,7 +68,7 @@ I am a **Computer Science and Mathematics undergraduate at Loughborough Universi
 
 <br>
 
-**Development & Workflow**
+**Other tools**
 <br>
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![RStudio](https://img.shields.io/badge/RStudio-75AADB?style=for-the-badge&logo=rstudio&logoColor=white)
@@ -77,7 +80,7 @@ I am a **Computer Science and Mathematics undergraduate at Loughborough Universi
 
 ---
 
-### 🚀 Featured Projects
+### Projects
 
 <div align="center">
 
@@ -95,28 +98,30 @@ I am a **Computer Science and Mathematics undergraduate at Loughborough Universi
 
 <br>
 
-- **[FitZone — Gym Membership Management & Recommendation System](https://github.com/sobigbesan17/FitZone)** · *Python, SQL, Scikit-learn, Tkinter*
-  Built a CRUD desktop application with Scikit-learn personalised workout recommendations (BMI & user profiles), `bcrypt` password hashing, SMTP email verification, and indexed SQL queries that reduced retrieval times by **21%**.
-- **[SQL-Ecommerce-Project](https://github.com/sobigbesan17/SQL-Ecommerce-Project)** · *SQL, MySQL*
-  Developed a data-driven optimisation strategy for a fast-growing e-commerce business across its first three years.
-- **[Netflix-Content-Analysis](https://github.com/sobigbesan17/Netflix-Content-Analysis)** · *Python, Pandas, Data Visualisation*
-  Conducted end-to-end data cleaning, exploratory data analysis (EDA), and visual storytelling on Netflix's movies and TV shows catalogue.
-- **Student Productivity Analysis & Presentation** · *Azure Databricks, Azure Data Lake Storage*
-  Wrangled and imputed a large student performance dataset using Z-score techniques, uncovering a **0.82 correlation** between sleep duration and final grades; presented actionable recommendations to **150 students**.
-- **Dynamic iBay E-Commerce Platform** · *MySQL, PHP, HTML, CSS*
-  Collaborated in a team of four to build a relational database-backed e-commerce platform, leading front-end development.
+- **[FitZone — Gym Membership Management & Recommendation System](https://github.com/sobigbesan17/FitZone)** · *Python, SQL, Scikit-learn, Tkinter*  
+  A desktop app for managing gym memberships, with personalised workout suggestions based on BMI and user profiles. It includes password hashing, email verification, and indexed SQL queries that improved retrieval times by 21%.
+
+- **[SQL E-commerce Project](https://github.com/sobigbesan17/SQL-Ecommerce-Project)** · *SQL, MySQL*  
+  Used SQL to explore how a fast-growing e-commerce business could improve its operations during its first three years.
+
+- **[Netflix Content Analysis](https://github.com/sobigbesan17/Netflix-Content-Analysis)** · *Python, Pandas, data visualisation*  
+  Cleaned and explored Netflix’s movies and TV shows catalogue, then used visualisations to share what I found.
+
+- **Student Productivity Analysis** · *Azure Databricks, Azure Data Lake Storage*  
+  Cleaned and prepared a student performance dataset, including handling outliers with Z-scores. I found a 0.82 correlation between sleep duration and final grades and presented the results to 150 students.
+
+- **Dynamic iBay E-commerce Platform** · *MySQL, PHP, HTML, CSS*  
+  Worked in a team of four to build an e-commerce platform backed by a relational database. I focused on the front end.
 
 ---
 
-### 🔥 Streak Stats
+### GitHub activity
 
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=sobigbesan17&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
-
-### 📊 GitHub Stats & Activity
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=sobigbesan17&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165" alt="GitHub Stats" />
@@ -130,7 +135,7 @@ I am a **Computer Science and Mathematics undergraduate at Loughborough Universi
 
 ---
 
-### 🤝 Connect With Me
+### Get in touch
 
 <div align="center">
 
@@ -138,4 +143,3 @@ I am a **Computer Science and Mathematics undergraduate at Loughborough Universi
 [![Email](https://img.shields.io/badge/Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sobigbesan17@gmail.com)
 
 </div>
-s your primary contact link.
