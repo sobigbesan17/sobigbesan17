@@ -1,14 +1,12 @@
 <div align="center">
-
-# Samuel Obigbesan
-
-**Computer Science & Mathematics Student**  
-*Data Analytics · Machine Learning · Data Engineering*
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samuel-obigbesan-582b632a3/)
-[![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/sobigbesan17)
-[![Email](https://img.shields.io/badge/Email-B44638?style=flat-square&logo=gmail&logoColor=white)](mailto:sobigbesan17@gmail.com)
-
+  <h1>Samuel Obigbesan</h1>
+  <p>
+    <strong>Computer Science &amp; Mathematics Student</strong><br>
+    <em>Data Analytics · Machine Learning · Data Engineering</em>
+  </p>
+  <a href="https://www.linkedin.com/in/samuel-obigbesan-582b632a3/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/sobigbesan17"><img src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="mailto:sobigbesan17@gmail.com"><img src="https://img.shields.io/badge/Email-B44638?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </div>
 
 ---
@@ -17,35 +15,26 @@
 
 I’m a Computer Science and Mathematics student at Loughborough University, interested in using data to clarify complex problems and support better decisions. My experience includes university projects in analytics and cloud data, application development, and collaborative work.
 
-<p>
-  &rsaquo; <strong>Degree</strong> — BSc Computer Science and Mathematics, Loughborough University <em>(in progress)</em><br>
-  &rsaquo; <strong>Focus</strong> — Data analytics, machine learning, and cloud data engineering<br>
-  &rsaquo; <strong>Location</strong> — Loughborough, United Kingdom<br>
-  &rsaquo; <strong>Certifications</strong> — CompTIA Data+ <em>(September 2026)</em> · BCS Business Analysis Foundation Certificate <em>(July 2026)</em>
-</p>
+&rsaquo; **Degree** — BSc Computer Science and Mathematics, Loughborough University *(in progress)*  
+&rsaquo; **Focus** — Data analytics, machine learning, and cloud data engineering  
+&rsaquo; **Location** — Loughborough, United Kingdom  
+&rsaquo; **Certifications** — CompTIA Data+ *(September 2026)* · BCS Business Analysis Foundation Certificate *(July 2026)*
 
 ---
 
 ## Experience & Highlights
 
-**Student Productivity Analysis**  
-*Azure Databricks · Azure Data Lake Storage*
+**Student Productivity Analysis** · *Azure Databricks, Azure Data Lake Storage*  
+&rsaquo; Analysed student data and identified a 0.82 correlation between sleep duration and final grades. Presented the findings to 150 students.
 
-> Analysed student data and identified a 0.82 correlation between sleep duration and final grades. Presented the findings to 150 students.
+**FitZone** · *Python, SQL*  
+&rsaquo; Added database indexes to a gym application, reducing query times by 21%.
 
-**FitZone**  
-*Python · SQL*
+**Desmos Global Math Art Contest** · *Blender, Excel*  
+&rsaquo; Placed in the top 80 for three consecutive years (2023–2025), among more than 10,000 entries.
 
-> Added database indexes to a gym application, reducing query times by 21%.
-
-**Desmos Global Math Art Contest**  
-*Blender · Excel*
-
-> Placed in the top 80 for three consecutive years (2023–2025), among more than 10,000 entries.
-
-**Course Representative**
-
-> Gathered feedback from more than 200 students and contributed to improvements in module guidance.
+**Course Representative**  
+&rsaquo; Gathered feedback from more than 200 students and contributed to improvements in module guidance.
 
 ---
 
@@ -82,17 +71,15 @@ I’m a Computer Science and Mathematics student at Loughborough University, int
 ## Projects
 
 <div align="center">
-
-<a href="https://github.com/sobigbesan17/FitZone">
-  <img width="32%" src="https://github-readme-stats.vercel.app/api/pin/?username=sobigbesan17&repo=FitZone&theme=default&bg_color=ffffff&title_color=0969da&text_color=57606a&icon_color=0969da&hide_border=true" alt="FitZone repository" />
-</a>
-<a href="https://github.com/sobigbesan17/SQL-Ecommerce-Project">
-  <img width="32%" src="https://github-readme-stats.vercel.app/api/pin/?username=sobigbesan17&repo=SQL-Ecommerce-Project&theme=default&bg_color=ffffff&title_color=0969da&text_color=57606a&icon_color=0969da&hide_border=true" alt="SQL E-commerce Project repository" />
-</a>
-<a href="https://github.com/sobigbesan17/Netflix-Content-Analysis">
-  <img width="32%" src="https://github-readme-stats.vercel.app/api/pin/?username=sobigbesan17&repo=Netflix-Content-Analysis&theme=default&bg_color=ffffff&title_color=0969da&text_color=57606a&icon_color=0969da&hide_border=true" alt="Netflix Content Analysis repository" />
-</a>
-
+  <a href="https://github.com/sobigbesan17/FitZone">
+    <img width="31%" src="https://github-readme-stats.vercel.app/api/pin/?username=sobigbesan17&repo=FitZone&theme=default&bg_color=ffffff&title_color=0969da&text_color=57606a&icon_color=0969da&hide_border=true" alt="FitZone repository">
+  </a>
+  <a href="https://github.com/sobigbesan17/SQL-Ecommerce-Project">
+    <img width="31%" src="https://github-readme-stats.vercel.app/api/pin/?username=sobigbesan17&repo=SQL-Ecommerce-Project&theme=default&bg_color=ffffff&title_color=0969da&text_color=57606a&icon_color=0969da&hide_border=true" alt="SQL E-commerce Project repository">
+  </a>
+  <a href="https://github.com/sobigbesan17/Netflix-Content-Analysis">
+    <img width="31%" src="https://github-readme-stats.vercel.app/api/pin/?username=sobigbesan17&repo=Netflix-Content-Analysis&theme=default&bg_color=ffffff&title_color=0969da&text_color=57606a&icon_color=0969da&hide_border=true" alt="Netflix Content Analysis repository">
+  </a>
 </div>
 
 ### FitZone — Gym Membership Management & Recommendation System
@@ -100,8 +87,8 @@ I’m a Computer Science and Mathematics student at Loughborough University, int
 
 Built a desktop application for gym membership management with personalised workout suggestions based on BMI and user profiles.
 
-- Implemented password hashing and email verification.
-- Added indexed SQL queries, reducing retrieval times by 21%.
+&rsaquo; Implemented password hashing and email verification.  
+&rsaquo; Added indexed SQL queries, reducing retrieval times by 21%.
 
 [View repository](https://github.com/sobigbesan17/FitZone)
 
@@ -134,21 +121,15 @@ Collaborated in a four-person team to build a database-backed e-commerce platfor
 ## GitHub Statistics
 
 <div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sobigbesan17&show_icons=true&include_all_commits=true&theme=default&bg_color=ffffff&title_color=0969da&text_color=57606a&icon_color=0969da&border_color=d0d7de" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sobigbesan17&layout=compact&theme=default&bg_color=ffffff&title_color=0969da&text_color=57606a&border_color=d0d7de" alt="Most-used programming languages" />
-
-<br>
-
-<img width="70%" src="https://streak-stats.demolab.com/?user=sobigbesan17&background=ffffff&ring=0969da&fire=bf8700&currStreakLabel=57606a&sideLabels=57606a&dates=6e7781&currStreakNum=24292f&sideNums=24292f&stroke=d0d7de&hide_border=true" alt="GitHub contribution streak" />
-
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=sobigbesan17&show_icons=true&include_all_commits=true&theme=default&bg_color=ffffff&title_color=0969da&text_color=57606a&icon_color=0969da&border_color=d0d7de" alt="GitHub statistics">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sobigbesan17&layout=compact&theme=default&bg_color=ffffff&title_color=0969da&text_color=57606a&border_color=d0d7de" alt="Most-used programming languages">
+  <br>
+  <img width="70%" src="https://streak-stats.demolab.com/?user=sobigbesan17&background=ffffff&ring=0969da&fire=bf8700&currStreakLabel=57606a&sideLabels=57606a&dates=6e7781&currStreakNum=24292f&sideNums=24292f&stroke=d0d7de&hide_border=true" alt="GitHub contribution streak">
 </div>
 
 ---
 
 ## Contact
 
-<p>
-  &rsaquo; <strong>LinkedIn</strong> — [Connect with me](https://www.linkedin.com/in/samuel-obigbesan-582b632a3/)<br>
-  &rsaquo; <strong>Email</strong> — [sobigbesan17@gmail.com](mailto:sobigbesan17@gmail.com)
-</p>
+&rsaquo; [Connect with me on LinkedIn](https://www.linkedin.com/in/samuel-obigbesan-582b632a3/)  
+&rsaquo; [Email me](mailto:sobigbesan17@gmail.com)
