@@ -15,10 +15,10 @@
 
 I’m a Computer Science and Mathematics student at Loughborough University. I’m interested in using data to clarify complex problems and support better decisions. My experience includes university projects in analytics and cloud data, application development, and collaborative work.
 
-&rsaquo; **Education** — BSc Computer Science and Mathematics, Loughborough University *(in progress)*  
-&rsaquo; **Areas of interest** — Data analytics, machine learning, and cloud data engineering  
-&rsaquo; **Location** — Loughborough, United Kingdom  
-&rsaquo; **Certifications** — CompTIA Data+ *(September 2026)* · BCS Business Analysis Foundation Certificate *(July 2026)*
+&rsaquo; **Education**: BSc Computer Science and Mathematics, Loughborough University *(in progress)*  
+&rsaquo; **Areas of interest**: Data analytics, machine learning, and cloud data engineering  
+&rsaquo; **Location**: Loughborough, United Kingdom  
+&rsaquo; **Certifications**: CompTIA Data+ *(September 2026)* · BCS Business Analysis Foundation Certificate *(July 2026)*
 
 ---
 
@@ -71,7 +71,7 @@ I’m a Computer Science and Mathematics student at Loughborough University. I�
 
 ## Projects
 
-### FitZone — Gym Membership Management & Recommendation System
+### FitZone: Gym Membership Management & Recommendation System
 *Python · SQL · Scikit-learn · Tkinter*
 
 Built a desktop application for gym membership management with personalised workout suggestions based on BMI and user profiles.
